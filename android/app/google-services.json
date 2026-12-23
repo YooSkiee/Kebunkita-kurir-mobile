@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "839629903071",
+    "project_id": "kebunkita-kurir",
+    "storage_bucket": "kebunkita-kurir.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:839629903071:android:3f5debe0cc99ba1a21856a",
+        "android_client_info": {
+          "package_name": "com.example.kebunkita_kurir_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-4bVq4i5RCUSLWTPivYIDf90e1XWr7t8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
